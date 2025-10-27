@@ -23,9 +23,13 @@ public class Filipkart_Amzon_Price
   public void Setup() 
   {
 	  WebDriverManager.chromedriver().setup();
-		ChromeOptions co=new ChromeOptions();
-		co.addArguments("--remote-allow-origins=*");
-         driver=new ChromeDriver(co);
+		ChromeOptions options=new ChromeOptions();
+		options.addArguments("--headless"); 
+		options.addArguments("--no-sandbox");
+		options.addArguments("--disable-dev-shm-usage");
+		options.addArguments("--disable-gpu");
+		options.addArguments("--window-size=1920,1080");
+         driver=new ChromeDriver(options);
 		driver.manage().window().maximize();
   }
   @Test
@@ -43,7 +47,7 @@ public class Filipkart_Amzon_Price
 		Thread.sleep(2000);
 		driver.findElement(By.xpath("//div[text()='Apple iPhone XR (Yellow, 64 GB) (Includes EarPods, Power Adapter)']")).click();
 		Thread.sleep(2000);
-		WebElement fprice=driver.findElement(By.xpath("//div[text()='₹47,900']"));
+		WebElement fprice=driver.findElement(By.xpath("//div[contains(text(),'47,900')]"));
 		String filitextprice=fprice.getText().replace("₹","").replace(",","").trim();
 		System.out.println(filitextprice);
 		 filipkartprice=Double.parseDouble(filitextprice);  //convert numeric value and we can compare it
