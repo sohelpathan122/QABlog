@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T13:25:03 GMT-05:00" name="Suite" finished-at="2025-10-27T13:25:03 GMT-05:00" duration-ms="0">
+    <groups>
+    </groups>
+  </suite> <!-- Suite -->
+  <suite started-at="2025-10-27T13:24:16 GMT-05:00" name="Suite (0)" finished-at="2025-10-27T13:25:03 GMT-05:00" duration-ms="46530">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T13:24:16 GMT-05:00" name="Test" finished-at="2025-10-27T13:25:03 GMT-05:00" duration-ms="46530">
+      <class name="Assignment_1.Filipkart_Amzon_Price">
+        <test-method is-config="true" signature="Setup()[pri:0, instance:Assignment_1.Filipkart_Amzon_Price@563f38c4]" started-at="2025-10-27T13:24:16 GMT-05:00" name="Setup" finished-at="2025-10-27T13:24:22 GMT-05:00" duration-ms="5860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="FlipkartPrice()[pri:0, instance:Assignment_1.Filipkart_Amzon_Price@563f38c4]" started-at="2025-10-27T13:24:22 GMT-05:00" name="FlipkartPrice" finished-at="2025-10-27T13:24:41 GMT-05:00" duration-ms="18101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FlipkartPrice -->
+        <test-method signature="AmazonPrice()[pri:1, instance:Assignment_1.Filipkart_Amzon_Price@563f38c4]" started-at="2025-10-27T13:24:41 GMT-05:00" name="AmazonPrice" finished-at="2025-10-27T13:25:03 GMT-05:00" duration-ms="22116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AmazonPrice -->
+        <test-method signature="Comparison()[pri:2, instance:Assignment_1.Filipkart_Amzon_Price@563f38c4]" started-at="2025-10-27T13:25:03 GMT-05:00" name="Comparison" finished-at="2025-10-27T13:25:03 GMT-05:00" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Comparison -->
+      </class> <!-- Assignment_1.Filipkart_Amzon_Price -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite (0) -->
+</testng-results>
